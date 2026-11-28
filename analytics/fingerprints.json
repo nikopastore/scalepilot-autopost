@@ -1,20 +1,5 @@
 [
   {
-    "guid": "f9ca282c41b77e9ced3e2831365b3a3d3c8ea3c6",
-    "ngrams": [
-      "still wasting 20 hours a",
-      "a week on resume screenings",
-      "20 hours a week on",
-      "resume screenings there s a",
-      "hours a week on resume",
-      "on resume screenings there s",
-      "week on resume screenings there",
-      "there s a smarter way",
-      "screenings there s a smarter",
-      "wasting 20 hours a week"
-    ]
-  },
-  {
     "guid": "a26f9d321d07ccc27565f3e73fd61cb8b10360a8",
     "ngrams": [
       "lagging behind at 42 days",
@@ -3284,6 +3269,21 @@
       "in seconds and reclaim your",
       "initial screenings let ai rank",
       "spend 20 hours a week"
+    ]
+  },
+  {
+    "guid": "f9c8b66b19c7c42093d51a6061e516dc63e0e435",
+    "ngrams": [
+      "hiring cycle is 42 days",
+      "14 outdated tech is costing",
+      "your hiring cycle is 42",
+      "days competitors 14 outdated tech",
+      "tech is costing you talent",
+      "outdated tech is costing you",
+      "is 42 days competitors 14",
+      "competitors 14 outdated tech is",
+      "cycle is 42 days competitors",
+      "42 days competitors 14 outdated"
     ]
   }
 ]
