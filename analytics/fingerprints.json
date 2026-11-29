@@ -1,19 +1,5 @@
 [
   {
-    "guid": "a26f9d321d07ccc27565f3e73fd61cb8b10360a8",
-    "ngrams": [
-      "lagging behind at 42 days",
-      "is your hiring process lagging",
-      "days competitors average just 14",
-      "your hiring process lagging behind",
-      "at 42 days competitors average",
-      "process lagging behind at 42",
-      "42 days competitors average just",
-      "hiring process lagging behind at",
-      "behind at 42 days competitors"
-    ]
-  },
-  {
     "guid": "1a7398f4ea475a6aa66e2d6ec96f1026d203ff73",
     "ngrams": [
       "ghost companies due to poor",
@@ -3284,6 +3270,25 @@
       "competitors 14 outdated tech is",
       "cycle is 42 days competitors",
       "42 days competitors 14 outdated"
+    ]
+  },
+  {
+    "guid": "a2d44149fc9fe5eb8f7de6cb0a6b7c0f7576e434",
+    "ngrams": [
+      "companies with poor communication time",
+      "poor communication time to switch",
+      "73 of candidates ghost companies",
+      "sms for 5x higher response",
+      "to switch to sms for",
+      "for 5x higher response rates",
+      "switch to sms for 5x",
+      "communication time to switch to",
+      "of candidates ghost companies with",
+      "with poor communication time to",
+      "ghost companies with poor communication",
+      "time to switch to sms",
+      "candidates ghost companies with poor",
+      "to sms for 5x higher"
     ]
   }
 ]
