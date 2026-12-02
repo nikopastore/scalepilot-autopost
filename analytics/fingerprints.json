@@ -1,21 +1,5 @@
 [
   {
-    "guid": "882b0411462c76fdb60f36e18d4cc7df1d0eb56d",
-    "ngrams": [
-      "hiring is costly building a",
-      "proactive talent pipeline is key",
-      "pipeline is key to reducing",
-      "building a proactive talent pipeline",
-      "is key to reducing recruitment",
-      "key to reducing recruitment expenses",
-      "is costly building a proactive",
-      "a proactive talent pipeline is",
-      "reactive hiring is costly building",
-      "talent pipeline is key to",
-      "costly building a proactive talent"
-    ]
-  },
-  {
     "guid": "7559d864724326f8615f57d2e6a484d8bedd681e",
     "ngrams": [
       "scarcity a myth it s",
@@ -3289,6 +3273,17 @@
       "is a targeting issue not",
       "the talent scarcity myth is",
       "issue not a supply problem"
+    ]
+  },
+  {
+    "guid": "e3df8c5d4e948adfb0bb6e5a9e49c710d9ad4d33",
+    "ngrams": [
+      "role stays open your revenue",
+      "day a critical role stays",
+      "every day a critical role",
+      "critical role stays open your",
+      "stays open your revenue shrinks",
+      "a critical role stays open"
     ]
   }
 ]
