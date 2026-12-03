@@ -1,9 +1,11 @@
 # ScalePilot — Analytics Report
 
-_Generated: 2026-12-02T13:05:39.107581+00:00_
+_Generated: 2026-12-03T17:18:34.225027+00:00_
 
 ## Top 5 Posts (by engagement score)
 
+- **💡 Insurance agencies waste 15+ hours verifying licenses manually – automate with NIPR verification for efficiency! ⏰🔍**  
+  score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-03T17:04:05+00:00 | style=unspecified | cta=question
 - **Every day a critical role stays open, your revenue shrinks! 💼📉**  
   score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-02T12:57:19+00:00 | style=unspecified | cta=question
 - **📊 The talent scarcity myth is a targeting issue, not a supply problem! 🎯**  
@@ -12,51 +14,49 @@ _Generated: 2026-12-02T13:05:39.107581+00:00_
   score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-11-29T22:02:42+00:00 | style=unspecified | cta=question
 - **🚀 Your hiring cycle is 42 days, competitors' 14. 🤔 Outdated tech is costing you talent.**  
   score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-11-28T22:02:39+00:00 | style=unspecified | cta=question
-- **Why spend 20 hours a week on initial screenings? 🎯 Let AI rank candidates in seconds and reclaim your time! 🔄**  
-  score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-11-27T23:15:49+00:00 | style=unspecified | cta=question
 
 ## Performance by Style
 
 - how_to: avg_score=0.0 (n=1)
 - mistake_avoid: avg_score=0.0 (n=2)
 - tool_tip: avg_score=0.0 (n=2)
-- unspecified: avg_score=0.0 (n=366)
+- unspecified: avg_score=0.0 (n=367)
 
 ## Performance by CTA Type
 
-- question: avg_score=0.0 (n=371)
+- question: avg_score=0.0 (n=372)
 
 ## Emoji Count in Title
 
-- 2: avg_score=0.0 (n=344)
+- 2: avg_score=0.0 (n=345)
 - 3+: avg_score=0.0 (n=27)
 
 ## Title Length
 
-- <= 120: avg_score=0.0 (n=323)
+- <= 120: avg_score=0.0 (n=324)
 - <= 160: avg_score=0.0 (n=47)
 - <= 200: avg_score=0.0 (n=1)
 
 ## Numbers / % / $ Present
 
 - no: avg_score=0.0 (n=89)
-- yes: avg_score=0.0 (n=282)
+- yes: avg_score=0.0 (n=283)
 
 ## Question Mark Present
 
-- no: avg_score=0.0 (n=149)
+- no: avg_score=0.0 (n=150)
 - yes: avg_score=0.0 (n=222)
 
 ## Bullets Present in Description
 
-- 1+: avg_score=0.0 (n=371)
+- 1+: avg_score=0.0 (n=372)
 
 ## Local Post Time Bucket
 
 - early-afternoon: avg_score=0.0 (n=2)
 - early-morning: avg_score=0.0 (n=1)
 - evening: avg_score=0.0 (n=87)
-- late-afternoon: avg_score=0.0 (n=262)
+- late-afternoon: avg_score=0.0 (n=263)
 - night: avg_score=0.0 (n=19)
 
 ## Next experiments
