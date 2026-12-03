@@ -1,19 +1,5 @@
 [
   {
-    "guid": "7559d864724326f8615f57d2e6a484d8bedd681e",
-    "ngrams": [
-      "scarcity a myth it s",
-      "myth it s really a",
-      "s really a targeting problem",
-      "is talent scarcity a myth",
-      "really a targeting problem for",
-      "a targeting problem for recruiters",
-      "it s really a targeting",
-      "talent scarcity a myth it",
-      "a myth it s really"
-    ]
-  },
-  {
     "guid": "f6031fbaa665d0bb8fc045d2130020e093c9fa98",
     "ngrams": [
       "proactive talent pipelines are the",
@@ -3284,6 +3270,21 @@
       "critical role stays open your",
       "stays open your revenue shrinks",
       "a critical role stays open"
+    ]
+  },
+  {
+    "guid": "55120621a1757747d1eaea7ef6c639efbbd06d29",
+    "ngrams": [
+      "insurance agencies waste 15 hours",
+      "manually automate with nipr verification",
+      "licenses manually automate with nipr",
+      "with nipr verification for efficiency",
+      "verifying licenses manually automate with",
+      "agencies waste 15 hours verifying",
+      "waste 15 hours verifying licenses",
+      "automate with nipr verification for",
+      "hours verifying licenses manually automate",
+      "15 hours verifying licenses manually"
     ]
   }
 ]
