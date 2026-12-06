@@ -1,26 +1,5 @@
 [
   {
-    "guid": "0644de7ed1b39812b17d6ce347507da36967d922",
-    "ngrams": [
-      "up in 10 days but",
-      "10 days but your process",
-      "are snapped up in 10",
-      "in 10 days but your",
-      "your process lags at 6",
-      "lags at 6 weeks don",
-      "candidates are snapped up in",
-      "but your process lags at",
-      "process lags at 6 weeks",
-      "6 weeks don t lose",
-      "don t lose a players",
-      "weeks don t lose a",
-      "days but your process lags",
-      "snapped up in 10 days",
-      "at 6 weeks don t",
-      "top candidates are snapped up"
-    ]
-  },
-  {
     "guid": "d397c23e88cf347cf9afa642d68f9090a1f0af01",
     "ngrams": [
       "already wasted 3 hours voice",
@@ -3287,6 +3266,19 @@
       "sales skills until the interview",
       "interview you ve wasted 3",
       "discover quick solutions with hirepriority"
+    ]
+  },
+  {
+    "guid": "a5c1ef8c79272cb3423660014a627310f38d709f",
+    "ngrams": [
+      "salary stop the financial bleed",
+      "30 of their salary stop",
+      "a bad hire costs 30",
+      "of their salary stop the",
+      "their salary stop the financial",
+      "costs 30 of their salary",
+      "hire costs 30 of their",
+      "bad hire costs 30 of"
     ]
   }
 ]
