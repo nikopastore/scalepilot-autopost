@@ -1,21 +1,5 @@
 [
   {
-    "guid": "5e103385b6a82edc66314810ae67a8fab3d3f8d1",
-    "ngrams": [
-      "initial screenings when ai ranks",
-      "20 hours a week on",
-      "screenings when ai ranks candidates",
-      "ai ranks candidates in seconds",
-      "when ai ranks candidates in",
-      "on initial screenings when ai",
-      "a week on initial screenings",
-      "hours a week on initial",
-      "why spend 20 hours a",
-      "spend 20 hours a week",
-      "week on initial screenings when"
-    ]
-  },
-  {
     "guid": "c152265932558d5d29a81f29c66b6cb904ea4eba",
     "ngrams": [
       "your time to fill 42",
@@ -3268,6 +3252,26 @@
       "of candidates ghost firms with",
       "firms with poor communication is",
       "candidates ghost firms with poor"
+    ]
+  },
+  {
+    "guid": "57c3d495b5859cb5f47e696e308bda5c4799ac74",
+    "ngrams": [
+      "reactive hiring costs 3x more",
+      "more than proactive recruiting are",
+      "you missing top talent by",
+      "proactive recruiting are you missing",
+      "missing top talent by waiting",
+      "hiring costs 3x more than",
+      "by waiting until you re",
+      "waiting until you re desperate",
+      "top talent by waiting until",
+      "3x more than proactive recruiting",
+      "than proactive recruiting are you",
+      "are you missing top talent",
+      "talent by waiting until you",
+      "costs 3x more than proactive",
+      "recruiting are you missing top"
     ]
   }
 ]
