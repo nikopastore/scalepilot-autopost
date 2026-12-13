@@ -1,20 +1,5 @@
 [
   {
-    "guid": "76bd9b4121cec80431685cf6fbacb9069a96be2b",
-    "ngrams": [
-      "costs build a proactive talent",
-      "talent pipeline for savings and",
-      "build a proactive talent pipeline",
-      "hiring triples your costs build",
-      "pipeline for savings and success",
-      "proactive talent pipeline for savings",
-      "your costs build a proactive",
-      "reactive hiring triples your costs",
-      "triples your costs build a",
-      "a proactive talent pipeline for"
-    ]
-  },
-  {
     "guid": "b730edc4332c357eb6d0b05039fbfc730298bae7",
     "ngrams": [
       "are we just targeting wrong",
@@ -3268,6 +3253,17 @@
       "every day a key role",
       "drags on proactive pipelines are",
       "open profits slip away traditional"
+    ]
+  },
+  {
+    "guid": "5597f7dc9efaf66618d0db32e10769eccf2bf33a",
+    "ngrams": [
+      "hours per hire manually verifying",
+      "agencies waste 15 hours per",
+      "waste 15 hours per hire",
+      "15 hours per hire manually",
+      "insurance agencies waste 15 hours",
+      "per hire manually verifying licenses"
     ]
   }
 ]
