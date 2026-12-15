@@ -1,22 +1,5 @@
 [
   {
-    "guid": "a9e98aa9bac9b4e7a8ec05216f887fac58c17aab",
-    "ngrams": [
-      "role stays open your revenue",
-      "every day a critical role",
-      "proactive talent pipelines are key",
-      "stays open your revenue potential",
-      "a critical role stays open",
-      "day a critical role stays",
-      "potential shrinks proactive talent pipelines",
-      "your revenue potential shrinks proactive",
-      "open your revenue potential shrinks",
-      "critical role stays open your",
-      "revenue potential shrinks proactive talent",
-      "shrinks proactive talent pipelines are"
-    ]
-  },
-  {
     "guid": "a7a32d9e670101c59606733e2e24398a38b316e4",
     "ngrams": [
       "verifying licenses let s change",
@@ -3265,6 +3248,20 @@
       "weeks streamline now or lose",
       "top candidates vanish in 10",
       "your process takes 6 weeks"
+    ]
+  },
+  {
+    "guid": "379cbd719f4c73b9511034b2f99fb370d64f41fd",
+    "ngrams": [
+      "interview you ve wasted 3",
+      "can t assess sales skills",
+      "skills until the interview you",
+      "t assess sales skills until",
+      "you ve wasted 3 hours",
+      "sales skills until the interview",
+      "the interview you ve wasted",
+      "assess sales skills until the",
+      "until the interview you ve"
     ]
   }
 ]
