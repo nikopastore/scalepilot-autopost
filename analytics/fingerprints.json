@@ -1,22 +1,5 @@
 [
   {
-    "guid": "6b6276e4f83f85b21c99b8af58abfe23b5c018c3",
-    "ngrams": [
-      "top candidates are gone in",
-      "but your 6 week process",
-      "week process can t keep",
-      "process can t keep up",
-      "candidates are gone in 10",
-      "10 days but your 6",
-      "gone in 10 days but",
-      "your 6 week process can",
-      "are gone in 10 days",
-      "in 10 days but your",
-      "days but your 6 week",
-      "6 week process can t"
-    ]
-  },
-  {
     "guid": "2a8d48b9f43233e0461216707f13fcddc6e55c01",
     "ngrams": [
       "struggling to gauge sales skills",
@@ -3262,6 +3245,26 @@
       "30 of their salary avoid",
       "avoid decision paralysis from unqualified",
       "costs 30 of their salary"
+    ]
+  },
+  {
+    "guid": "d4b70444cf3df5d072b44e3c15723dfa7e1248bf",
+    "ngrams": [
+      "of their salary reduce unqualified",
+      "a bad hire can cost",
+      "can cost you 30 of",
+      "you 30 of their salary",
+      "salary reduce unqualified resumes with",
+      "hire can cost you 30",
+      "unqualified resumes with hirepriority s",
+      "cost you 30 of their",
+      "with hirepriority s pre qualification",
+      "reduce unqualified resumes with hirepriority",
+      "resumes with hirepriority s pre",
+      "their salary reduce unqualified resumes",
+      "bad hire can cost you",
+      "30 of their salary reduce",
+      "hirepriority s pre qualification systems"
     ]
   }
 ]
