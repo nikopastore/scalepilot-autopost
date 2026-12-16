@@ -1,20 +1,5 @@
 [
   {
-    "guid": "a7a32d9e670101c59606733e2e24398a38b316e4",
-    "ngrams": [
-      "verifying licenses let s change",
-      "manually verifying licenses let s",
-      "licenses let s change that",
-      "agencies waste 15 hours per",
-      "insurance agencies waste 15 hours",
-      "hire manually verifying licenses let",
-      "15 hours per hire manually",
-      "per hire manually verifying licenses",
-      "hours per hire manually verifying",
-      "waste 15 hours per hire"
-    ]
-  },
-  {
     "guid": "6b6276e4f83f85b21c99b8af58abfe23b5c018c3",
     "ngrams": [
       "top candidates are gone in",
@@ -3262,6 +3247,21 @@
       "the interview you ve wasted",
       "assess sales skills until the",
       "until the interview you ve"
+    ]
+  },
+  {
+    "guid": "467100da614e85994e5f9e0febca83dab505ddc2",
+    "ngrams": [
+      "bad hire costs 30 of",
+      "of their salary avoid decision",
+      "a bad hire costs 30",
+      "decision paralysis from unqualified resumes",
+      "their salary avoid decision paralysis",
+      "hire costs 30 of their",
+      "salary avoid decision paralysis from",
+      "30 of their salary avoid",
+      "avoid decision paralysis from unqualified",
+      "costs 30 of their salary"
     ]
   }
 ]
