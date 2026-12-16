@@ -1,9 +1,11 @@
 # ScalePilot — Analytics Report
 
-_Generated: 2026-12-16T07:23:06.052361+00:00_
+_Generated: 2026-12-16T22:38:36.328005+00:00_
 
 ## Top 5 Posts (by engagement score)
 
+- **A bad hire can cost you 30% of their salary! Reduce unqualified resumes with HirePriority's pre-qualification systems. 📉🤝**  
+  score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-16T22:30:41+00:00 | style=unspecified | cta=question
 - **🔧 A bad hire costs 30% of their salary! Avoid decision paralysis from unqualified resumes. 🎯**  
   score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-16T07:17:52+00:00 | style=unspecified | cta=question
 - **Can't assess sales skills until the interview? You've wasted 3 hours. ⏰🧑‍💼**  
@@ -12,44 +14,42 @@ _Generated: 2026-12-16T07:23:06.052361+00:00_
   score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-14T05:28:04+00:00 | style=unspecified | cta=question
 - **Insurance agencies waste 15+ hours per hire manually verifying licenses. 🕒🔍**  
   score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-13T05:50:57+00:00 | style=unspecified | cta=question
-- **Every day a key role stays open, profits slip away. Traditional hiring drags on; proactive pipelines are the answer. 🔄💼**  
-  score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-12T07:25:35+00:00 | style=unspecified | cta=question
 
 ## Performance by Style
 
 - how_to: avg_score=0.0 (n=1)
 - mistake_avoid: avg_score=0.0 (n=2)
 - tool_tip: avg_score=0.0 (n=2)
-- unspecified: avg_score=0.0 (n=379)
+- unspecified: avg_score=0.0 (n=380)
 
 ## Performance by CTA Type
 
-- question: avg_score=0.0 (n=384)
+- question: avg_score=0.0 (n=385)
 
 ## Emoji Count in Title
 
-- 2: avg_score=0.0 (n=356)
+- 2: avg_score=0.0 (n=357)
 - 3+: avg_score=0.0 (n=28)
 
 ## Title Length
 
 - <= 120: avg_score=0.0 (n=335)
-- <= 160: avg_score=0.0 (n=48)
+- <= 160: avg_score=0.0 (n=49)
 - <= 200: avg_score=0.0 (n=1)
 
 ## Numbers / % / $ Present
 
 - no: avg_score=0.0 (n=91)
-- yes: avg_score=0.0 (n=293)
+- yes: avg_score=0.0 (n=294)
 
 ## Question Mark Present
 
-- no: avg_score=0.0 (n=156)
+- no: avg_score=0.0 (n=157)
 - yes: avg_score=0.0 (n=228)
 
 ## Bullets Present in Description
 
-- 1+: avg_score=0.0 (n=384)
+- 1+: avg_score=0.0 (n=385)
 
 ## Local Post Time Bucket
 
@@ -58,7 +58,7 @@ _Generated: 2026-12-16T07:23:06.052361+00:00_
 - evening: avg_score=0.0 (n=87)
 - late-afternoon: avg_score=0.0 (n=263)
 - morning: avg_score=0.0 (n=1)
-- night: avg_score=0.0 (n=24)
+- night: avg_score=0.0 (n=25)
 
 ## Next experiments
 
