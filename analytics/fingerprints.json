@@ -1,22 +1,5 @@
 [
   {
-    "guid": "ec183a5a08fc0df8e564c069c7f680f4389f01a5",
-    "ngrams": [
-      "costs 30 of their salary",
-      "a bad hire costs 30",
-      "of their salary cut through",
-      "cut through resume noise with",
-      "bad hire costs 30 of",
-      "30 of their salary cut",
-      "hire costs 30 of their",
-      "noise with pre qualification systems",
-      "their salary cut through resume",
-      "salary cut through resume noise",
-      "through resume noise with pre",
-      "resume noise with pre qualification"
-    ]
-  },
-  {
     "guid": "ff8dc3381a72c8907d5a5301c18d9ca5ffccda1a",
     "ngrams": [
       "waste 20 hours a week",
@@ -3269,6 +3252,25 @@
       "resumes when ai can do",
       "20 hours a week screening",
       "ai can do it in"
+    ]
+  },
+  {
+    "guid": "5915611fdb15eede69838e378a0e93fa8e622b02",
+    "ngrams": [
+      "42 days but your competitors",
+      "take just 14 time to",
+      "14 time to rethink your",
+      "just 14 time to rethink",
+      "your competitors take just 14",
+      "to rethink your recruitment strategy",
+      "competitors take just 14 time",
+      "average hiring time is 42",
+      "time is 42 days but",
+      "but your competitors take just",
+      "is 42 days but your",
+      "days but your competitors take",
+      "hiring time is 42 days",
+      "time to rethink your recruitment"
     ]
   }
 ]
