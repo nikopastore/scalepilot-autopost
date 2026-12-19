@@ -1,18 +1,5 @@
 [
   {
-    "guid": "ff8dc3381a72c8907d5a5301c18d9ca5ffccda1a",
-    "ngrams": [
-      "waste 20 hours a week",
-      "hours a week on resume",
-      "20 hours a week on",
-      "why waste 20 hours a",
-      "a week on resume screenings",
-      "resume screenings streamline with ai",
-      "on resume screenings streamline with",
-      "week on resume screenings streamline"
-    ]
-  },
-  {
     "guid": "522234036e025dba5f00df2a1c765a36675c179d",
     "ngrams": [
       "process dragging at 42 days",
@@ -3271,6 +3258,22 @@
       "days but your competitors take",
       "hiring time is 42 days",
       "time to rethink your recruitment"
+    ]
+  },
+  {
+    "guid": "f94289689413599cc474d7bf0efb48eb6896e888",
+    "ngrams": [
+      "communication is your recruitment process",
+      "candidates ghost companies with poor",
+      "ghost companies with poor communication",
+      "companies with poor communication is",
+      "with poor communication is your",
+      "recruitment process driving talent away",
+      "your recruitment process driving talent",
+      "73 of candidates ghost companies",
+      "is your recruitment process driving",
+      "poor communication is your recruitment",
+      "of candidates ghost companies with"
     ]
   }
 ]
