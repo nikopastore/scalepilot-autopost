@@ -1,18 +1,5 @@
 [
   {
-    "guid": "522234036e025dba5f00df2a1c765a36675c179d",
-    "ngrams": [
-      "process dragging at 42 days",
-      "is your hiring process dragging",
-      "dragging at 42 days competitors",
-      "your hiring process dragging at",
-      "42 days competitors fill in",
-      "days competitors fill in 14",
-      "hiring process dragging at 42",
-      "at 42 days competitors fill"
-    ]
-  },
-  {
     "guid": "9b306416d147ba99099b0539c57082f09f1dac0f",
     "ngrams": [
       "poor communication discover how an",
@@ -3274,6 +3261,27 @@
       "is your recruitment process driving",
       "poor communication is your recruitment",
       "of candidates ghost companies with"
+    ]
+  },
+  {
+    "guid": "68ca4d3c558b534438674cb903a601904eae14ff",
+    "ngrams": [
+      "top talent within reach by",
+      "by nurturing your talent pool",
+      "3x more than proactive talent",
+      "costs 3x more than proactive",
+      "more than proactive talent pipeline",
+      "talent within reach by nurturing",
+      "talent pipeline building keep top",
+      "within reach by nurturing your",
+      "keep top talent within reach",
+      "pipeline building keep top talent",
+      "reach by nurturing your talent",
+      "reactive hiring costs 3x more",
+      "building keep top talent within",
+      "than proactive talent pipeline building",
+      "hiring costs 3x more than",
+      "proactive talent pipeline building keep"
     ]
   }
 ]
