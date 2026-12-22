@@ -1,25 +1,5 @@
 [
   {
-    "guid": "611e983990b8be7ac058574ed82cde90c8413891",
-    "ngrams": [
-      "hiring costs 3x more than",
-      "a proactive talent pipeline is",
-      "recruitment strategy costing you top",
-      "strategy costing you top talent",
-      "pipeline is your recruitment strategy",
-      "talent pipeline is your recruitment",
-      "than building a proactive talent",
-      "reactive hiring costs 3x more",
-      "building a proactive talent pipeline",
-      "proactive talent pipeline is your",
-      "more than building a proactive",
-      "3x more than building a",
-      "costs 3x more than building",
-      "is your recruitment strategy costing",
-      "your recruitment strategy costing you"
-    ]
-  },
-  {
     "guid": "c35dc6d973e3b711b58677c2993ed85c0ae17082",
     "ngrams": [
       "is talent scarcity a myth",
@@ -3279,6 +3259,20 @@
       "talent scarcity myth is a",
       "job postings bring volume not",
       "a targeting problem broad job"
+    ]
+  },
+  {
+    "guid": "2edad130e2681bac130a401a3906ca60b28d6d79",
+    "ngrams": [
+      "daily proactive pipelines can change",
+      "unfilled role shrinks your revenue",
+      "potential daily proactive pipelines can",
+      "shrinks your revenue potential daily",
+      "proactive pipelines can change that",
+      "your revenue potential daily proactive",
+      "every unfilled role shrinks your",
+      "revenue potential daily proactive pipelines",
+      "role shrinks your revenue potential"
     ]
   }
 ]
