@@ -1,23 +1,5 @@
 [
   {
-    "guid": "c35dc6d973e3b711b58677c2993ed85c0ae17082",
-    "ngrams": [
-      "is talent scarcity a myth",
-      "issue not a lack of",
-      "a lack of qualified candidates",
-      "not a lack of qualified",
-      "talent scarcity a myth it",
-      "myth it s often a",
-      "s often a targeting issue",
-      "a targeting issue not a",
-      "it s often a targeting",
-      "scarcity a myth it s",
-      "often a targeting issue not",
-      "a myth it s often",
-      "targeting issue not a lack"
-    ]
-  },
-  {
     "guid": "155befaee43b89b74d6a399da1ee08325f2076b4",
     "ngrams": [
       "revenue potential shrinks proactive talent",
@@ -3273,6 +3255,25 @@
       "every unfilled role shrinks your",
       "revenue potential daily proactive pipelines",
       "role shrinks your revenue potential"
+    ]
+  },
+  {
+    "guid": "b24d5f5d7b70ef567ca3f567238f49ef0af7fa8d",
+    "ngrams": [
+      "verifying licenses automate with hirepriority",
+      "per hire verifying licenses automate",
+      "licenses automate with hirepriority to",
+      "hours per hire verifying licenses",
+      "to save time and reduce",
+      "15 hours per hire verifying",
+      "hirepriority to save time and",
+      "waste 15 hours per hire",
+      "agencies waste 15 hours per",
+      "save time and reduce errors",
+      "hire verifying licenses automate with",
+      "with hirepriority to save time",
+      "insurance agencies waste 15 hours",
+      "automate with hirepriority to save"
     ]
   }
 ]
