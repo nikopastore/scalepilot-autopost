@@ -1,22 +1,22 @@
 feature,bucket,avg_eng_score,n_posts
-bullets,1+,0.0,391
-cta,question,0.0,391
-emoji,2,0.0,363
+bullets,1+,0.0,392
+cta,question,0.0,392
+emoji,2,0.0,364
 emoji,3+,0.0,28
 len,<= 120,0.0,340
-len,<= 160,0.0,50
+len,<= 160,0.0,51
 len,<= 200,0.0,1
 number,no,0.0,92
-number,yes,0.0,299
+number,yes,0.0,300
 question,no,0.0,161
-question,yes,0.0,230
+question,yes,0.0,231
 style,how_to,0.0,1
 style,mistake_avoid,0.0,2
 style,tool_tip,0.0,2
-style,unspecified,0.0,386
+style,unspecified,0.0,387
 time,early-afternoon,0.0,2
 time,early-morning,0.0,7
-time,evening,0.0,92
+time,evening,0.0,93
 time,late-afternoon,0.0,263
 time,morning,0.0,1
 time,night,0.0,26
