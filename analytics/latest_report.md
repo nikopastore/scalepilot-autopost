@@ -1,9 +1,11 @@
 # ScalePilot — Analytics Report
 
-_Generated: 2026-12-24T20:40:12.341361+00:00_
+_Generated: 2026-12-25T20:34:33.840175+00:00_
 
 ## Top 5 Posts (by engagement score)
 
+- **📈 Struggling to assess sales skills before interviews? Voice AI can help! 🎯**  
+  score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-25T20:26:16+00:00 | style=unspecified | cta=question
 - **Top candidates leave the market in 10 days. Is your 6-week hiring process costing you talent? 🕒🔍**  
   score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-24T20:29:26+00:00 | style=unspecified | cta=question
 - **📊 Insurance agencies waste 15+ hours per hire verifying licenses! ⏳ Automate with HirePriority to save time and reduce errors. 💼**  
@@ -12,50 +14,48 @@ _Generated: 2026-12-24T20:40:12.341361+00:00_
   score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-22T20:42:47+00:00 | style=unspecified | cta=question
 - **📊 The talent scarcity myth is a targeting problem: broad job postings bring volume, not quality. 🎯**  
   score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-21T22:25:11+00:00 | style=unspecified | cta=question
-- **Reactive hiring costs 3x more than proactive talent pipeline building! 🌟 Keep top talent within reach by nurturing your talent pool. 📈**  
-  score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-20T19:07:10+00:00 | style=unspecified | cta=question
 
 ## Performance by Style
 
 - how_to: avg_score=0.0 (n=1)
 - mistake_avoid: avg_score=0.0 (n=2)
 - tool_tip: avg_score=0.0 (n=2)
-- unspecified: avg_score=0.0 (n=388)
+- unspecified: avg_score=0.0 (n=389)
 
 ## Performance by CTA Type
 
-- question: avg_score=0.0 (n=393)
+- question: avg_score=0.0 (n=394)
 
 ## Emoji Count in Title
 
-- 2: avg_score=0.0 (n=365)
+- 2: avg_score=0.0 (n=366)
 - 3+: avg_score=0.0 (n=28)
 
 ## Title Length
 
-- <= 120: avg_score=0.0 (n=341)
+- <= 120: avg_score=0.0 (n=342)
 - <= 160: avg_score=0.0 (n=51)
 - <= 200: avg_score=0.0 (n=1)
 
 ## Numbers / % / $ Present
 
 - no: avg_score=0.0 (n=92)
-- yes: avg_score=0.0 (n=301)
+- yes: avg_score=0.0 (n=302)
 
 ## Question Mark Present
 
 - no: avg_score=0.0 (n=161)
-- yes: avg_score=0.0 (n=232)
+- yes: avg_score=0.0 (n=233)
 
 ## Bullets Present in Description
 
-- 1+: avg_score=0.0 (n=393)
+- 1+: avg_score=0.0 (n=394)
 
 ## Local Post Time Bucket
 
 - early-afternoon: avg_score=0.0 (n=2)
 - early-morning: avg_score=0.0 (n=7)
-- evening: avg_score=0.0 (n=94)
+- evening: avg_score=0.0 (n=95)
 - late-afternoon: avg_score=0.0 (n=263)
 - morning: avg_score=0.0 (n=1)
 - night: avg_score=0.0 (n=26)
