@@ -1,27 +1,5 @@
 [
   {
-    "guid": "5abde480511652db6218c261132b14421a74ab47",
-    "ngrams": [
-      "top candidates are snapped up",
-      "your hiring process drags on",
-      "on for 6 weeks capture",
-      "in 10 days but your",
-      "drags on for 6 weeks",
-      "weeks capture a players faster",
-      "are snapped up in 10",
-      "6 weeks capture a players",
-      "up in 10 days but",
-      "candidates are snapped up in",
-      "process drags on for 6",
-      "but your hiring process drags",
-      "10 days but your hiring",
-      "for 6 weeks capture a",
-      "days but your hiring process",
-      "snapped up in 10 days",
-      "hiring process drags on for"
-    ]
-  },
-  {
     "guid": "5fd856043cb2a5b4296ea976119bc9955e070ffa",
     "ngrams": [
       "voice ai for instant insights",
@@ -3268,6 +3246,19 @@
       "assess sales skills before interviews",
       "skills before interviews voice ai",
       "to assess sales skills before"
+    ]
+  },
+  {
+    "guid": "cdca04b0a6c410bcedf86356446e4a871c10de97",
+    "ngrams": [
+      "a bad hire 30 of",
+      "of their first year salary",
+      "30 of their first year",
+      "the cost of a bad",
+      "cost of a bad hire",
+      "of a bad hire 30",
+      "bad hire 30 of their",
+      "hire 30 of their first"
     ]
   }
 ]
