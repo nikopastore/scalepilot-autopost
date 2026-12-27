@@ -1,19 +1,5 @@
 [
   {
-    "guid": "5fd856043cb2a5b4296ea976119bc9955e070ffa",
-    "ngrams": [
-      "voice ai for instant insights",
-      "skills before interviews meet voice",
-      "struggling to assess sales skills",
-      "sales skills before interviews meet",
-      "meet voice ai for instant",
-      "assess sales skills before interviews",
-      "to assess sales skills before",
-      "interviews meet voice ai for",
-      "before interviews meet voice ai"
-    ]
-  },
-  {
     "guid": "9eb41ed572cc44a7b7ab5528ae6fe2044bbf368d",
     "ngrams": [
       "of a bad hire 30",
@@ -3259,6 +3245,22 @@
       "of a bad hire 30",
       "bad hire 30 of their",
       "hire 30 of their first"
+    ]
+  },
+  {
+    "guid": "8d9aa832a3e2573852c9c1c1399feb929e983a01",
+    "ngrams": [
+      "hours a week on initial",
+      "spend 20 hours a week",
+      "on initial screenings let ai",
+      "why spend 20 hours a",
+      "screenings let ai do it",
+      "let ai do it in",
+      "week on initial screenings let",
+      "a week on initial screenings",
+      "ai do it in seconds",
+      "20 hours a week on",
+      "initial screenings let ai do"
     ]
   }
 ]
