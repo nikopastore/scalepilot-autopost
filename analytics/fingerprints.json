@@ -1,17 +1,5 @@
 [
   {
-    "guid": "9eb41ed572cc44a7b7ab5528ae6fe2044bbf368d",
-    "ngrams": [
-      "of a bad hire 30",
-      "a bad hire 30 of",
-      "cost of a bad hire",
-      "average cost of a bad",
-      "bad hire 30 of their",
-      "the average cost of a",
-      "hire 30 of their salary"
-    ]
-  },
-  {
     "guid": "e6edd8477c3934f2e67ee24e79bcea8436520327",
     "ngrams": [
       "weekly on screenings manual resume",
@@ -3261,6 +3249,21 @@
       "ai do it in seconds",
       "20 hours a week on",
       "initial screenings let ai do"
+    ]
+  },
+  {
+    "guid": "a0df2abbf03b719e20be0da2916916270caee27d",
+    "ngrams": [
+      "ghost companies with poor communication",
+      "enhance engagement with sms first",
+      "of candidates ghost companies with",
+      "candidates ghost companies with poor",
+      "communication enhance engagement with sms",
+      "companies with poor communication enhance",
+      "poor communication enhance engagement with",
+      "73 of candidates ghost companies",
+      "engagement with sms first strategies",
+      "with poor communication enhance engagement"
     ]
   }
 ]
