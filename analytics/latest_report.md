@@ -1,9 +1,11 @@
 # ScalePilot — Analytics Report
 
-_Generated: 2026-12-29T21:50:32.126104+00:00_
+_Generated: 2026-12-30T21:25:50.969461+00:00_
 
 ## Top 5 Posts (by engagement score)
 
+- **⏱️ Reactive hiring is 3x more costly than proactive talent pipelines. 🎯 Is your company missing out on top talent?**  
+  score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-30T21:05:47+00:00 | style=unspecified | cta=question
 - **🚨 73% of candidates ghost companies with poor communication! Is your outreach strategy effective enough? 📈**  
   score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-29T21:45:13+00:00 | style=unspecified | cta=question
 - **73% of candidates ghost companies with poor communication. Enhance engagement with SMS-first strategies! 📈📱**  
@@ -12,50 +14,48 @@ _Generated: 2026-12-29T21:50:32.126104+00:00_
   score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-27T19:28:13+00:00 | style=unspecified | cta=question
 - **The cost of a bad hire? 30% of their first-year salary! 😱📉**  
   score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-26T19:18:07+00:00 | style=unspecified | cta=question
-- **📈 Struggling to assess sales skills before interviews? Voice AI can help! 🎯**  
-  score=0.0 | likes=0 | replies=0 | reposts=0 | clicks=0 | saves=0 | time=2026-12-25T20:26:16+00:00 | style=unspecified | cta=question
 
 ## Performance by Style
 
 - how_to: avg_score=0.0 (n=1)
 - mistake_avoid: avg_score=0.0 (n=2)
 - tool_tip: avg_score=0.0 (n=2)
-- unspecified: avg_score=0.0 (n=393)
+- unspecified: avg_score=0.0 (n=394)
 
 ## Performance by CTA Type
 
-- question: avg_score=0.0 (n=398)
+- question: avg_score=0.0 (n=399)
 
 ## Emoji Count in Title
 
-- 2: avg_score=0.0 (n=370)
+- 2: avg_score=0.0 (n=371)
 - 3+: avg_score=0.0 (n=28)
 
 ## Title Length
 
-- <= 120: avg_score=0.0 (n=346)
+- <= 120: avg_score=0.0 (n=347)
 - <= 160: avg_score=0.0 (n=51)
 - <= 200: avg_score=0.0 (n=1)
 
 ## Numbers / % / $ Present
 
 - no: avg_score=0.0 (n=92)
-- yes: avg_score=0.0 (n=306)
+- yes: avg_score=0.0 (n=307)
 
 ## Question Mark Present
 
 - no: avg_score=0.0 (n=161)
-- yes: avg_score=0.0 (n=237)
+- yes: avg_score=0.0 (n=238)
 
 ## Bullets Present in Description
 
-- 1+: avg_score=0.0 (n=398)
+- 1+: avg_score=0.0 (n=399)
 
 ## Local Post Time Bucket
 
 - early-afternoon: avg_score=0.0 (n=2)
 - early-morning: avg_score=0.0 (n=7)
-- evening: avg_score=0.0 (n=98)
+- evening: avg_score=0.0 (n=99)
 - late-afternoon: avg_score=0.0 (n=263)
 - morning: avg_score=0.0 (n=1)
 - night: avg_score=0.0 (n=27)
