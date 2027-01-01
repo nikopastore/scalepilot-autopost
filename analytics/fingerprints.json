@@ -1,21 +1,5 @@
 [
   {
-    "guid": "97f824161dc7aca58477aa0c69b2c19e165cd605",
-    "ngrams": [
-      "reactive hiring costs 3x more",
-      "a proactive talent pipeline are",
-      "talent pipeline are you missing",
-      "3x more than a proactive",
-      "hiring costs 3x more than",
-      "more than a proactive talent",
-      "than a proactive talent pipeline",
-      "are you missing top talent",
-      "costs 3x more than a",
-      "proactive talent pipeline are you",
-      "pipeline are you missing top"
-    ]
-  },
-  {
     "guid": "c9be18b93b5f206a6a6d3ca4201d82dd7dc0fa8a",
     "ngrams": [
       "scarcity is real it s",
@@ -3269,6 +3253,20 @@
       "postings attract volume not quality",
       "a targeting problem broad job",
       "scarcity is a targeting problem"
+    ]
+  },
+  {
+    "guid": "0a5797a4357cf3d6727006ea6639bc839db568e8",
+    "ngrams": [
+      "spend 20 hours weekly on",
+      "resume screenings ai ranks candidates",
+      "on resume screenings ai ranks",
+      "screenings ai ranks candidates in",
+      "weekly on resume screenings ai",
+      "why spend 20 hours weekly",
+      "ai ranks candidates in seconds",
+      "20 hours weekly on resume",
+      "hours weekly on resume screenings"
     ]
   }
 ]
